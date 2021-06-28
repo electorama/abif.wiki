@@ -10,7 +10,7 @@ May 2021, it has been undergoing discussion on the
 
 # Planning
 
-Everything associated with ABIF as of right now (Monday, June 28) is very ad hoc.  See [Planning](../Planning) for more about the plan for ABIF.
+Everything associated with ABIF as of right now (Monday, June 28) is very ad hoc.  See [Planning](Planning) for more about the plan for ABIF.
 
 # Copyright
 
