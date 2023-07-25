@@ -11,7 +11,7 @@ In looking forward, it may be important to look to the past:
 * 2022
    * In April 2022, [User:RobLa](https://electowiki.org/wiki/User:RobLa) put [a poll on GitHub](https://electowiki.org/wiki/Electowiki:GitHub): https://github.com/electorama/abif/discussions/31 .  No one seemed to notice.
 * 2023
-   * In March 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) started seriously wrapping his head around the parser library he was using ([](https:lark
+   * In March 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) started seriously wrapping his head around the parser library he was using (the [Lark parsing library for Python](https://lark-parser.readthedocs.io/en/latest/))
    * In April 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
    * In May 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
    * In June 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
