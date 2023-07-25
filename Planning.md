@@ -1,16 +1,20 @@
-Everything associated with ABIF as of this writing (on Monday, June 28) is very ad hoc.
+"_No plan survives contact with the enemy._" -- paraphrasing Helmuth von Moltke the Elder ([wikiquote](https://en.wikiquote.org/wiki/Helmuth_von_Moltke_the_Elder))
 
-Here's what to expect with respect to ABIF:
+In looking forward, it may be important to look to the past:
+* 2021
+  * In May 2021, the main discussions were on the [/r/EndFPTP subreddit](https://electowiki.org/wiki/EndFPTP) and on the [election-methods-list](https://electowiki.org/wiki/EM-list).  
+  * In June 2021, the discussions shifted over to the EM-list, and then mostly on the GitHub issue tracker.
+  * In July 2021, conversations were dying down, but then [User:RobLa](https://electowiki.org/wiki/User:RobLa) published an [EBNF](https://en.wikipedia.org/wiki/EBNF) file describing ABIF. More activity occurred on GitHub.
+   * In August 2021, conversations mostly shifted over to GitHub. [User:RobLa](https://electowiki.org/wiki/User:RobLa) opened [the "Discussions" area on electorama/abif on GitHub](https://github.com/electorama/abif/discussions), and provided an update on the project.
+   * In September and October, RobLa let himself get distracted by other things
+   * In November, RobLa published "[November 2021 progress on ABIF](https://github.com/electorama/abif/discussions/20)", which documented lack of progress.  [The cookie had been licked](https://communitymgt.fandom.com/wiki/Cookie_Licking).
+* 2022
+   * In April 2022, [User:RobLa](https://electowiki.org/wiki/User:RobLa) put [a poll on GitHub](https://electowiki.org/wiki/Electowiki:GitHub): https://github.com/electorama/abif/discussions/31 .  No one seemed to notice.
+* 2023
+   * In March 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) started seriously wrapping his head around the parser library he was using ([](https:lark
+   * In April 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
+   * In May 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
+   * In June 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
+   * In July 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) traveled.  When he returned from his trip, he had completely forgotten where he was on his Lark-based parser.  Moreover, he started to believe that Lark wasn't saving him any time at all, since he's pretty good with regular expressions, and he designed ABIF to be easily parsable using regexps.
 
-* 21W26: 2021-06-28 (Mon) - 2021-07-04 (Sun)
-  * robla hopes to publish the parser he's been working on, and reply to some of the [ABIF issue comments](https://github.com/electorama/abif/issues) from the past week.
-* 21W27: 2021-07-05 (Mon) - 2021-07-11 (Sun)
-  * (unplanned)
-* 21W28: 2021-07-12 (Mon) - 2021-07-18 (Sun)
-  * (unplanned)
-* 21W29: 2021-07-19 (Mon) - 2021-07-25 (Sun)
-  * (unplanned)
-* 21W30: 2021-07-26 (Mon) - 2021-08-01 (Sun)
-  * (unplanned)
-
-Hopefully, over the course of the coming weeks, a plan will come into greater focus.
+There's not a plan yet for how to restore momentum on this project.  Please share your thoughts, either [on the issue tracker here on GitHub](https://github.com/electorama/abif/wiki/Planning/) or in [the discussion area here on GitHub](https://github.com/electorama/abif/discussions).  Your comments would also be appreciated in other places, but we'll start with those two.
