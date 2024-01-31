@@ -16,5 +16,8 @@ In looking forward, it may be important to look to the past:
    * In May 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) did some development work, trying to use Lark and Python to put ABIF files into sensible data structures.
    * In June 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) traveled.  When he returned from his trip, he had completely forgotten where he was on his Lark-based parser.  Moreover, he started to believe that Lark wasn't saving him any time at all, since he's pretty good with regular expressions, and he designed ABIF to be easily parsable using regexps.
    * In July 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) neglected ABIF, but started paying attention toward the end of the month.
+   * In August 2023, [User:RobLa](https://electowiki.org/wiki/User:RobLa) started on "abiftool" (see https://github.com/electorama/abiftool )
+* 2024
+   * In January 2024, [User:RobLa](https://electowiki.org/wiki/User:RobLa) updated this plan, after several fruitful months working on abiftool.
 
-There's not a plan yet for how to restore momentum on this project.  Please share your thoughts, either [on the issue tracker here on GitHub](https://github.com/electorama/abif/wiki/Planning/) or in [the discussion area here on GitHub](https://github.com/electorama/abif/discussions).  Your comments would also be appreciated in other places, but we'll start with those two.
+The plan is work on either this "abif" repo or the "abiftool" repo until there are a lot of contributors on one of them.  Please share your thoughts on what the plan should be, either [on the issue tracker here on GitHub](https://github.com/electorama/abif/wiki/Planning/) or in [the discussion area here on GitHub](https://github.com/electorama/abif/discussions).  Your comments would also be appreciated in other places, but we'll start with those two.
